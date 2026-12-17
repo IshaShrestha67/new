@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Form in HTML</title>
+</head>
+<body>
+    <h1>Form in HTML</h1>
+    <!-- 
+    <form> - initiate form in html 
+        attributes:
+     action - provides files and path where the form data will be sent.
+     method- approach to sent data from form.
+     get - data is visible in url, only supports data small in size.
+     post - secure apporach - data is sent in a secure aaway, supports data large in size.   
+    
+    -->
+    <Form action="" method="">
+<label for="name" > Enter Name</lable>
+<input type="text" name="name" id="name"
+placeholder= "Isha Shrestha">
+<br><br>
+<label for ="email">Email </label>
+<input type="email" name ="name" id="name"
+placeholder="abc@gmail.com" required>
+<br><br>
+
+<label for ="age">Age</label>
+<input type="number" name ="age" id="age"
+placeholder="enter age">
+<br><br>
+
+
+
+<label for="cover letter ">Cover letter </label>
+<textarea name="coverletter " id="coverletter"
+    placeholder="type cover letter in 250 words."
+    rows="10" cols="50"> </textarea>
+    <br><br>
+
+    <label for="gender" >Gender </label>
+<input type="radio" name ="" id="">
+<label for="">Female</label>
+<input type="radio" name="" id ="">
+<label for="male">Male</label>
+<br><br>
+
+<label for="skills">Skills</label>
+<input type="checkbox" name="skills" id="python">
+<label for="python">python</label>
+<input type="checkbox" name="skills" id="MYSQL">
+<label for="MYSQL">MYSQL</label>
+<input type="checkbox" name="skills" id="Office 365">
+<label for="Office 365">Office 365</label>
+
+
+    <!-- 
+    input- 
+    type - text - for text input
+    type - email - for email 
+    type - number - for number 
+    type - radio - multiple choice single select 
+    type - checkbox = multiple choice multiple select
+
+    -->
+<!-- 
+label- used to provide caption for input field  
+for in level- same value with id of input field 
+input - to input data in form 
+id- unique selector of input field 
+name - used to send data in backend 
+placeholder - assist user by placing for input.
+
+-->
+
+<button type ="submit">Submit</button>
+    </Form>
+</body>
+</html>

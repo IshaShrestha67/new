@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form in HTML</title>
+</head>
+
+<body>
+    <h1>Form Day 2</h1>
+
+    <form action="" method="">
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email"
+        placeholder="abc@gmail.com" required>
+
+        <br><br>
+
+        <label for="pw">Password:</label>
+        <input type="password" name="pw" id="pw"
+        placeholder="*********" required>
+
+        <br><br>
+
+        <label for="country">Country:</label>
+
+        <select name="country" id="country">
+            <option value="" disabled selected>Select country</option>
+
+            <optgroup label="Asia">
+                <option value="Nepal">Nepal</option>
+                <option value="Korea">Korea</option>
+                <option value="China">China</option>
+            </optgroup>
+
+            <optgroup label="Europe">
+                <option value="Germany">Germany</option>
+                <option value="UK">UK</option>
+                <option value="France">France</option>
+            </optgroup>
+
+            <optgroup label="Oceania">
+                <option value="Australia">Australia</option>
+            </optgroup>
+        </select>
+
+        <br><br>
+
+        <label for="url">Website:</label>
+        <input type="url" name="url" id="url"
+        placeholder="https://www.url.com">
+
+        <br><br>
+
+        <label for="file">Upload File:</label>
+        <input type="file" name="file" id="file">
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+</body>
+</html>
